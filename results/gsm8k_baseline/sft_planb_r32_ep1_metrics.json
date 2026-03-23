@@ -1,0 +1,20 @@
+{
+  "model": "Qwen3-1.7B-Base + SFT Plan B (sft_planb_r32_ep1)",
+  "adapter_path": "results/sft_gsm8k/planb_r32/checkpoint-2094",
+  "dataset": "GSM8K test",
+  "total": 1319,
+  "max_new_tokens": 512,
+  "accuracy": 0.7703,
+  "correct": 1016,
+  "truncated": 7,
+  "no_extract": 0,
+  "extraction_methods": {
+    "boxed": 1308,
+    "last_num": 11
+  },
+  "total_time_s": 1521.6,
+  "avg_time_s": 1.15,
+  "avg_output_tokens": 133,
+  "throughput_tps": 115.6,
+  "peak_vram_gb": 3.72
+}

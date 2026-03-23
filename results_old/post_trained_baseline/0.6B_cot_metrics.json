@@ -1,0 +1,15 @@
+{
+  "accuracy": 0.5913570887035633,
+  "extracted": 0.9969673995451099,
+  "format_breakdown": {
+    "####": 0.0,
+    "boxed": 0.7225170583775588,
+    "last_num": 0.2744503411675512,
+    "none": 0.003032600454890068
+  },
+  "total_time_s": 2520.1,
+  "avg_time_s": 1.91,
+  "peak_vram_gb": 1.5,
+  "n_examples": 1319,
+  "model": "0.6B"
+}

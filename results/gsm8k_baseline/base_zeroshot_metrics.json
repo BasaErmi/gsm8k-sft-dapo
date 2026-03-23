@@ -1,0 +1,22 @@
+{
+  "model": "Qwen3-1.7B-Base",
+  "experiment": "base_zeroshot",
+  "dataset": "GSM8K test",
+  "total": 1319,
+  "max_new_tokens": 512,
+  "accuracy": 0.4337,
+  "correct": 572,
+  "truncated": 364,
+  "no_extract": 322,
+  "extraction_methods": {
+    "last_num": 663,
+    "no_extract": 322,
+    "boxed": 326,
+    "####": 8
+  },
+  "total_time_s": 3361.1,
+  "avg_time_s": 2.55,
+  "avg_output_tokens": 292,
+  "throughput_tps": 114.7,
+  "peak_vram_gb": 3.54
+}

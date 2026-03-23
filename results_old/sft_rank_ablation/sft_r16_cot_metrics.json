@@ -1,0 +1,15 @@
+{
+  "accuracy": 0.6133434420015162,
+  "extracted": 1.0,
+  "format_breakdown": {
+    "####": 0.9984836997725549,
+    "boxed": 0.0,
+    "last_num": 0.001516300227445034,
+    "none": 0.0
+  },
+  "total_time_s": 1463.1,
+  "avg_time_s": 1.11,
+  "peak_vram_gb": 4.06,
+  "n_examples": 1319,
+  "model": "sft_r16"
+}

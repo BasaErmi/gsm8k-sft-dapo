@@ -1,0 +1,18 @@
+{
+  "model": "Qwen3-1.7B-Base + DAPO (dapo_ep2)",
+  "adapter_path": "results/grpo/dapo_g16/checkpoint-2840",
+  "dataset": "GSM8K test",
+  "total": 1319,
+  "accuracy": 0.8567,
+  "correct": 1130,
+  "truncated": 36,
+  "no_extract": 0,
+  "extraction_methods": {
+    "boxed": 1282,
+    "last_num": 37
+  },
+  "total_time_s": 402.0,
+  "avg_time_s": 0.305,
+  "avg_output_tokens": 192,
+  "peak_vram_gb": 6.41
+}
